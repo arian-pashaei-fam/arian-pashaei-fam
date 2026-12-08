@@ -21,7 +21,7 @@ I’m also pursuing an **M.Sc. in Computer Networks**, with an academic interest
 
 | Project | My contribution |
 | :--- | :--- |
-| **Student pre-registration** | Contributed to multi-step parent forms, RTL workspaces for staff, API and workflow integration, role- and scope-based access, validation, and automated tests. |
+| **Student pre-registration** | Worked on the multi-step student transfer form, pre-submission checks for academic records and destination schools, and document-specific error messages. Also contributed to school-assisted enrollment and provincial enrollment reports. |
 | **Contract management** | Worked on the PostgreSQL data model, Express/Sequelize service structure, and API contracts for staged Gateway integration. |
 | **Knowledge management** | Analyzed business rules and designed role-based workflows for submission, review, revision, and publication. |
 | **Meeting management** | Designed the request-to-meeting flow, Jalali calendar behavior, access rules, and reporting structure. |
