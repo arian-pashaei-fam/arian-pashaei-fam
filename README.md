@@ -22,9 +22,9 @@ I’m also pursuing an **M.Sc. in Computer Networks**, with an academic interest
 | Project | My contribution |
 | :--- | :--- |
 | **Student pre-registration** | Worked on the multi-step student transfer form, pre-submission checks for academic records and destination schools, and document-specific error messages. Also contributed to school-assisted enrollment and provincial enrollment reports. |
-| **Contract management** | Worked on the PostgreSQL data model, Express/Sequelize service structure, and API contracts for staged Gateway integration. |
-| **Knowledge management** | Analyzed business rules and designed role-based workflows for submission, review, revision, and publication. |
-| **Meeting management** | Designed the request-to-meeting flow, Jalali calendar behavior, access rules, and reporting structure. |
+| **Contract management** | Developed data models and services for contracts, agreements, amendments, and guarantees. Worked on integrating related forms and pages through an enterprise gateway. |
+| **Knowledge management** | Implemented group submissions, review and revision routing, inbox and outbox notifications, and browsing published knowledge by category. |
+| **Meeting management** | Designed and developed a prototype with a Jalali calendar, scheduling, time and room conflict warnings, minutes, and reports. |
 
 [Explore the case studies in my portfolio →](https://arian-portfolio-eight.vercel.app/#archive)
 
